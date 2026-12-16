@@ -1,0 +1,36 @@
+---
+defaults:
+  name: FN010 Belt Rider
+  features:
+  - description: Vibrator
+    id: 5c3e8a71-2b94-4d6f-a1e3-9b7c4d2f8a01
+    output:
+      vibrate:
+        value:
+        - 0
+        - 100
+    index: 0
+  - description: Stroke Oscillation Speed
+    id: 5c3e8a71-2b94-4d6f-a1e3-9b7c4d2f8a02
+    output:
+      oscillate:
+        value:
+        - 0
+        - 100
+    index: 1
+  id: 1a9f6e2c-3b4d-4c8e-9f1a-7d2b5c8e4a10
+configurations:
+- identifier:
+  - FN010-RX
+  - FN010
+  name: ILLUSIONCLUB FN010 Belt Rider
+  id: 9d4b2f60-7a1c-4e85-b3d2-6f8a1c5e9b03
+communication:
+- btle:
+    names:
+    - FN010-RX
+    - FN010
+    services:
+      0000ffee-0000-1000-8000-00805f9b34fb:
+        tx: 0000ee01-0000-1000-8000-00805f9b34fb
+        rx: 0000ee02-0000-1000-8000-00805f9b34fb
